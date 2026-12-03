@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Local databases & environment variables
+*.db
+*.sqlite3
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
